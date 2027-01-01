@@ -6,9 +6,9 @@
   "description": "src/spestimator/data/bacteria.16SrRNA.fna",
   "number-of-letters": 38948308,
   "number-of-sequences": 26888,
-  "last-updated": "2026-11-13T21:18:00",
+  "last-updated": "2027-01-01T05:21:00",
   "number-of-volumes": 1,
-  "bytes-total": 16276573,
+  "bytes-total": 16276379,
   "bytes-to-cache": 10185424,
   "files": [
     "bacteria.16SrRNA.ndb",
